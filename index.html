@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Der Weihnachts-Wichtel-Generator 🎅</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>🎄 Wichtel-Werkstatt 🎄</h1>
+            <p class="subtitle">Finde heraus, wen du beschenken darfst!</p>
+        </header>
+
+        <section id="input-section" class="card">
+            <h2>Wer macht mit?</h2>
+            
+            <div class="mode-toggle-container">
+                <button id="mode-simple-btn" class="mode-btn active">🎲 Einfach</button>
+                <button id="mode-smart-btn" class="mode-btn">✨ Smart</button>
+            </div>
+
+            <div id="simple-container">
+                <p class="instruction">Gib die Namen aller Teilnehmer ein (einer pro Zeile):</p>
+                <textarea id="names-input" placeholder="Maria&#10;Josef&#10;Caspar&#10;Melchior&#10;Balthasar" rows="8"></textarea>
+            </div>
+
+            <div id="smart-container" class="hidden">
+                <p class="instruction">Füge Teilnehmer hinzu und verrate uns ihre Vorlieben für das smarte Matching!</p>
+                <div id="participants-container">
+                    <!-- Dynamic rows will be added here -->
+                </div>
+                <button id="add-participant-btn" class="btn secondary-btn" style="margin-bottom: 1rem;">➕ Person hinzufügen</button>
+            </div>
+            
+            <div class="error-message" id="error-msg"></div>
+            
+            <button id="start-btn" class="btn primary-btn">🎁 Wichtel auslosen</button>
+        </section>
+
+        <section id="result-section" class="card hidden">
+            <h2>✨ Die Zuteilung ist fertig! ✨</h2>
+            <p class="instruction">Hier sind die Wichtel-Paare. Klicke auf eine Karte, um zu sehen, wer beschenkt wird, oder kopiere den Text für die Person.</p>
+            
+            <div id="results-list" class="results-grid">
+                <!-- Ergebnisse werden hier generiert -->
+            </div>
+
+            <button id="reset-btn" class="btn secondary-btn">🔄 Neu starten</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Frohe Weihnachten wünscht das Wichtel-Team! 🦌</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
